@@ -1,0 +1,6 @@
+{"timestamp":"2026-12-23T20:00:00Z","event":"login_failure","actor":"unknown-user","source":"synthetic-auth","ip":"192.0.2.10"}
+{"timestamp":"2026-12-23T20:01:00Z","event":"login_failure","actor":"unknown-user","source":"synthetic-auth","ip":"192.0.2.10"}
+{"timestamp":"2026-12-23T20:02:00Z","event":"login_failure","actor":"unknown-user","source":"synthetic-auth","ip":"192.0.2.10"}
+{"timestamp":"2026-12-23T20:03:00Z","event":"privilege_change","actor":"operator","source":"synthetic-iam","new_role":"admin"}
+{"timestamp":"2026-12-23T20:04:00Z","event":"data_export","actor":"operator","source":"synthetic-app","records":250}
+{"timestamp":"2026-12-23T20:05:00Z","event":"malware_alert","actor":"workstation-01","source":"synthetic-edr","signature":"TRAINING_ONLY"}
